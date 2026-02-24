@@ -10,7 +10,7 @@ function App() {
   const [settings, setSettings] = useState(initInfo.hasDict ? false : true);
 
   return (
-    <div className="flex flex-col h-dvh">
+    <div className="flex flex-col h-dvh pb-[env(safe-area-inset-bottom)] overflow-hidden">
       <Header settings={settings} setSettings={setSettings} />
       {settings ? <Settings /> : <Main />}
     </div>
