@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+@font-face {
+  font-family: "Assistant";
+  src: url("/Assistant-VariableFont_wght.ttf");
+  font-weight: 100 900;
+}
+
+/* @font-face {
+  font-family: "Taamey";
+  src: url("/Taamey_D.woff2");
+  font-weight: 100 900;
+} */

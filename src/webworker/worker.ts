@@ -23,8 +23,7 @@ worker.addEventListener("message", (event) => {
   }
 });
 
-let initPromise: Promise<unknown> | null = null;
-
+let initPromise: Promise<{ hasDict: boolean; dictSize?: number }> | null = null;
 
 export function ensureInit() {
   if (initPromise) return initPromise;
@@ -33,13 +32,13 @@ export function ensureInit() {
     const offDone = onWorker("init_done", (msg) => {
       offDone();
       offErr();
-      resolve(msg); // { type:"init_done", hasDict, dictSize, ... }
+      resolve(msg as unknown as { hasDict: boolean; dictSize?: number }); // { type:"init_done", hasDict, dictSize, ... }
     });
 
     const offErr = onWorker("error", (msg) => {
       offDone();
       offErr();
-    // @ts-expect-error -- msg is unknown
+      // @ts-expect-error -- msg is unknown
       reject(new Error(msg.error ?? "Worker error"));
     });
 

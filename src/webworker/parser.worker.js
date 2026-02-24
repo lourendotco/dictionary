@@ -86,7 +86,6 @@ async function loadDictFromIDBAndSet() {
 
     return {
       hasDict: true,
-      dictSize: dictU8.length,
       compressionLevel: row.compressionLevel ?? 3,
       createdAt: row.createdAt ?? null,
       trainCount: row.trainCount ?? null,

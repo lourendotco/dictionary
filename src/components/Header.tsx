@@ -7,7 +7,7 @@ export default function Header(props: {
   const { settings, setSettings } = props;
 
   return (
-    <header className="w-screen flex items-center justify-end px-5 py-2">
+    <header className="w-screen flex items-center justify-end px-5 py-4">
       {settings ? (
         <button className="cursor-pointer" onClick={() => setSettings(false)}>
           <svg
@@ -36,7 +36,7 @@ export default function Header(props: {
             xmlns="http://www.w3.org/2000/svg"
             fill="none"
             viewBox="0 0 24 24"
-            strokeWidth={1.5}
+            strokeWidth={1}
             stroke="currentColor"
             className="size-6"
           >
