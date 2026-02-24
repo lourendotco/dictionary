@@ -1,5 +1,5 @@
 {
-  "background_color": "#5C7EAB",
+  "background_color": "#FFFFFF",
   "dir": "ltr",
   "display": "standalone",
   "name": "Dictionary",
@@ -7,7 +7,7 @@
   "scope": "/",
   "short_name": "Dictionary",
   "start_url": "/",
-  "theme_color": "#F19FB2",
+  "theme_color": "#FFFFFF",
   "icons": [
     {
       "src": "windows11/SmallTile.scale-100.png",
