@@ -42,20 +42,19 @@ export default function Main() {
     search(q);
   };
   return (
-    <div className="flex-1 flex flex-col">
+    <div className="flex-1 flex flex-col px-4">
+      <input
+        type="search"
+        dir="RTL"
+        className="w-full border-[0.5px] rounded-2xl px-2 py-1"
+        onChange={onSearchInput}
+        placeholder="חיפוש"
+      />
       <div
-        className="fixed w-full px-2"
-        style={{ paddingBottom: "0.5rem", bottom: "env(safe-area-inset-bottom)" }}
-      >
-        <input
-          type="search"
-          dir="RTL"
-          className="w-full border-[0.5px] border-blue-900 rounded-2xl px-2 py-1 bg-white/80 backdrop-blur-xs"
-          onChange={onSearchInput}
-          placeholder="חיפוש"
-        />
-      </div>
-      <div ref={ref} id="results" className="prose max-w-none px-4 flex-1 overflow-y-auto" />
+        ref={ref}
+        id="results"
+        className="prose max-w-none flex-1 overflow-y-auto"
+      />
     </div>
   );
 }
