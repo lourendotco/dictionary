@@ -42,7 +42,7 @@ export default function Main() {
     search(q);
   };
   return (
-    <div>
+    <div className="flex-1 flex flex-col">
       <div
         className="fixed w-full px-2"
         style={{ paddingBottom: "0.5rem", bottom: "env(safe-area-inset-bottom)" }}
@@ -55,7 +55,7 @@ export default function Main() {
           placeholder="חיפוש"
         />
       </div>
-      <div ref={ref} id="results" className="prose max-w-none px-4" />
+      <div ref={ref} id="results" className="prose max-w-none px-4 flex-1 overflow-y-auto" />
     </div>
   );
 }

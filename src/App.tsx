@@ -10,7 +10,7 @@ function App() {
   const [settings, setSettings] = useState(initInfo.hasDict ? false : true);
 
   return (
-    <div className="flex flex-col">
+    <div className="flex flex-col h-dvh">
       <Header settings={settings} setSettings={setSettings} />
       {settings ? <Settings /> : <Main />}
     </div>
