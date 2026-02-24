@@ -44,8 +44,8 @@ export default function Main() {
   return (
     <div>
       <div
-        className="fixed bottom-0 w-full px-2"
-        style={{ paddingBottom: "max(0.5rem, env(safe-area-inset-bottom))" }}
+        className="fixed w-full px-2"
+        style={{ paddingBottom: "0.5rem", bottom: "env(safe-area-inset-bottom)" }}
       >
         <input
           type="search"
