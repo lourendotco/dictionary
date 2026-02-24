@@ -43,7 +43,10 @@ export default function Main() {
   };
   return (
     <div>
-      <div className="fixed bottom-0 px-2 w-full pb-2">
+      <div
+        className="fixed bottom-0 w-full px-2"
+        style={{ paddingBottom: "max(0.5rem, env(safe-area-inset-bottom))" }}
+      >
         <input
           type="search"
           dir="RTL"
